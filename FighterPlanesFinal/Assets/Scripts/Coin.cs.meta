@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 81d7df71e48a23c4b9a505a6143dc11f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - audioPlayer: {fileID: 9124063524969695236, guid: f95beb52bb56a904cbd4a1627325834a, type: 3}
+  - coinSound: {fileID: 8300000, guid: 90b3ebbc618813a44b27143d1d188ff7, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
