@@ -9,8 +9,8 @@ Modifications: A boss plane and 2 new powerups. As well as creating a start scre
 
 For me, the biggest challenge was getting the boss plane to move correctly and setting up the volume slider. I wanted the boss to move horizontally and bounce off the sides of the screen and I had to try many possible solutions before landing on the one I did: making barriers for the plane to bounce off of that the player can't see. As for the volume slider, the way it all connects still doesn't really make sense in my mind.
 
-Google Drive Link: https://drive.google.com/drive/folders/1zdLMkiBbm085troyfKofbquXkXeSNlbV?usp=sharing
+Google Drive Build Link: https://drive.google.com/drive/folders/1zdLMkiBbm085troyfKofbquXkXeSNlbV?usp=sharing
 
 Repository Link: https://github.com/dusknight02/Computor-As-A-Medium/tree/Final/Final%20Scripts
 
-Alternative REPO:
+Alternative REPO (Only has the project directory): https://github.com/jean-brucato/Computer-As-a-Medium
